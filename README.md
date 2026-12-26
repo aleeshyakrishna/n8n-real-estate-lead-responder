@@ -6,6 +6,28 @@ A lead comes in by email or through the website form. Gemini reads the message a
 
 > Built as a portfolio project and tested with sample leads. "Marsa Nook Properties" is a made-up agency name.
 
+## Screenshots
+
+**The workflow in n8n**
+
+![Workflow](screenshots/01-workflow.png)
+
+**A successful run (hot lead: website form → Gemini → scored, logged, replied, alerted)**
+
+![Successful run](screenshots/02-successful-run.png)
+
+**Leads logged to Google Sheets** (test leads; email addresses hidden)
+
+![Google Sheet](screenshots/03-google-sheet-log.png)
+
+**The auto-reply the client gets** (the workflow's email template, shown with a test lead's details)
+
+![Auto-reply email](screenshots/04-auto-reply-email.png)
+
+**The Telegram alert the agent gets for hot leads** (test leads)
+
+![Telegram hot lead alert](screenshots/05-telegram-alert.png)
+
 ## The problem
 
 Agents in Dubai get leads from portals, email and their website at all hours. Slow replies lose clients, and copying details into a sheet by hand takes time and causes mistakes.
